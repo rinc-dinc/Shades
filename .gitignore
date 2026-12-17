@@ -1,0 +1,7 @@
+# videos, models and output - too big for git
+*.mov
+*.mp4
+*.pt
+clips/
+*_shades_preview.jpg
+__pycache__/
